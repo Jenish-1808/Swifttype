@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Oxanium:wght@300;400;600;700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #050d1a; }
+
+:root {
+  --bg:         #050d1a;
+  --surface:    #071224;
+  --surface2:   #0b1e38;
+  --surface3:   #0f2847;
+  --border:     #0e2d52;
+  --border2:    #163a65;
+  --cyan:       #00d4ff;
+  --cyan-dim:   #00aacc;
+  --cyan-glow:  rgba(0,212,255,0.18);
+  --cyan-faint: rgba(0,212,255,0.06);
+  --text:       #e3eaf0;
+  --text-mid:   #a2d1f0;
+  --text-dim:   #eef2f5;
+  --correct:    #00e5a0;
+  --wrong:      #ff4d6d;
+  --wrong-dim:  rgba(255,77,109,0.25);
+  --gold:       #ffc86a;
+  --purple:     #a78bfa;
+  --font-mono:    'Space Mono', monospace;
+  --font-display: 'Oxanium', sans-serif;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --space-1: 6px;
+  --space-2: 10px;
+  --space-3: 14px;
+  --space-4: 20px;
+  --shadow-soft: 0 4px 20px rgba(0,0,0,0.3);
+  --shadow-card: 0 8px 36px rgba(0,0,0,0.45);
+}
+
+@keyframes blink {
+  0%,100%{opacity:1} 50%{opacity:0}
+}
+@keyframes fadeUp {
+  from{opacity:0;transform:translateY(20px)}
+  to{opacity:1;transform:translateY(0)}
+}
+@keyframes fadeIn {
+  from{opacity:0} to{opacity:1}
+}
+@keyframes timerPulse {
+  0%,100%{text-shadow:0 0 20px rgba(255,77,109,0.6)}
+  50%{text-shadow:0 0 40px rgba(255,77,109,0.9),0 0 80px rgba(255,77,109,0.3)}
+}
+
+/* User info styles */
+.tt-user-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-left: auto;
+  margin-right: var(--space-4);
+}
+
+.tt-user-name {
+  color: var(--text-mid);
+  font-size: 0.9rem;
+  font-family: var(--font-mono);
+}
+
+.tt-logout-btn {
+  background: var(--surface3);
+  border: 1px solid var(--border);
+  color: var(--text-mid);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: all 0.2s ease;
+}
+
+.tt-logout-btn:hover {
+  background: var(--wrong-dim);
+  border-color: var(--wrong);
+  color: var(--wrong);
+}
+@keyframes slideIn {
+  from{opacity:0;transform:translateX(20px)}
+  to{opacity:1;transform:translateX(0)}
+}
+@keyframes spin {
+  to{transform:rotate(360deg)}
+}
